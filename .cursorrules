@@ -1,0 +1,12 @@
+Project Context:
+- This is a simplified showcase for an Indian Railways UTS mobile app redesign.
+- Focus: Improving reliability, usability, and performance[cite: 18, 22].
+- Domain: Smart Transportation[cite: 41].
+
+Coding Rules:
+- Framework: Next.js (App Router) with TypeScript.
+- Styling: Tailwind CSS (Mobile-first design).
+- Scope: Build a 'Vertical Slice' only (Login -> Station Selection -> Digital Ticket).
+- Efficiency: Use mock data from 'mockData.json' instead of a real database.
+- Tone: Professional, clean, and modular code.
+- Constraints: Ensure the UI handles high concurrency simulation (loading states)[cite: 27, 29].
